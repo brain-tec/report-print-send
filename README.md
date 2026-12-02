@@ -1,4 +1,7 @@
 
+[![Support the OCA](https://odoo-community.org/readme-banner-image)](https://odoo-community.org/get-involved?utm_source=repo-readme)
+
+# report-print-send
 [![Runboat](https://img.shields.io/badge/runboat-Try%20me-875A7B.png)](https://runboat.odoo-community.org/builds?repo=OCA/report-print-send&target_branch=19.0)
 [![Pre-commit Status](https://github.com/OCA/report-print-send/actions/workflows/pre-commit.yml/badge.svg?branch=19.0)](https://github.com/OCA/report-print-send/actions/workflows/pre-commit.yml?query=branch%3A19.0)
 [![Build Status](https://github.com/OCA/report-print-send/actions/workflows/test.yml/badge.svg?branch=19.0)](https://github.com/OCA/report-print-send/actions/workflows/test.yml?query=branch%3A19.0)
@@ -6,8 +9,6 @@
 [![Translation Status](https://translation.odoo-community.org/widgets/report-print-send-19-0/-/svg-badge.svg)](https://translation.odoo-community.org/engage/report-print-send-19-0/?utm_source=widget)
 
 <!-- /!\ do not modify above this line -->
-
-# report-print-send
 
 report-print-send
 
@@ -22,11 +23,11 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [base_report_to_label_printer](base_report_to_label_printer/) | 19.0.1.1.1 |  | Report to label printer
-[base_report_to_printer](base_report_to_printer/) | 19.0.1.2.6 |  | Report to printer
+[base_report_to_printer](base_report_to_printer/) | 19.0.1.2.7 |  | Report to printer
 [base_report_to_printer_cups](base_report_to_printer_cups/) | 19.0.0.2.1 |  | Report to printer CUPS
 [base_report_to_printer_qztray](base_report_to_printer_qztray/) | 19.0.1.0.2 | <a href='https://github.com/miquelalzanillas'><img src='https://github.com/miquelalzanillas.png' width='32' height='32' style='border-radius:50%;' alt='miquelalzanillas'/></a> | Report to QZ Tray
 [base_report_to_printer_websocket](base_report_to_printer_websocket/) | 19.0.1.0.0 |  | Report to printer via WebSocket
-[printer_zpl2](printer_zpl2/) | 19.0.1.1.1 |  | Add a ZPL II label printing feature
+[printer_zpl2](printer_zpl2/) | 19.0.1.1.2 |  | Add a ZPL II label printing feature
 
 [//]: # (end addons)
 
